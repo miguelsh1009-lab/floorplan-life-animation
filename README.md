@@ -7,7 +7,9 @@
 ## 素材入口
 
 - 用户指定：`http://127.0.0.1:8473/`
-- 2026-12-08 本机连接失败；尚未确认楼盘名称、接口和素材权限，未导入任何楼盘数据。
+- 素材源项目 Online Sales Office：`/Users/Jingx/work/在线售楼处`。无需依赖临时 HTTP 服务即可读取本地素材。
+- 已确认包含保利·都汇和煦户型、样板间、航拍及楼栋模型。源项目也含金地湖城风华历史模型，必须按来源区分，不得混用。
+- 优先核验 `assets/plans/poly-126.jpg`、`assets/poly-room-vr/plan.png`、`assets/poly-room-vr/rooms.json`、`assets/poly-originals/sources.json` 和 `assets/site/result.json`；尚未导入原始素材，未完成模型逐件归属核验。
 - 参考视频：https://x.com/andyl5cc/status/2129919532856983817
 
 ## 首版验收
